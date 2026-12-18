@@ -19,5 +19,8 @@
     "mongoose": "^8.6.2",
     "nodemailer": "^6.9.15",
     "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=26.15.1"
   }
 }
